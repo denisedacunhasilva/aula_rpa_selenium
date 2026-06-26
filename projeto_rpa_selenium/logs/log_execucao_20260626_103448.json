@@ -1,0 +1,10 @@
+{
+    "data_execucao": "2026-06-26 10:36:25",
+    "arquivo_entrada": "c:\\dev\\aula_rpa_selenium\\projeto_rpa_selenium\\entrada\\base_busca.xlsx",
+    "arquivo_resultado_final": "c:\\dev\\aula_rpa_selenium\\projeto_rpa_selenium\\saida\\resultado_coleta_20260626_103448.xlsx",
+    "arquivo_entrada_historico": "c:\\dev\\aula_rpa_selenium\\projeto_rpa_selenium\\historico\\base_busca_processada_20260626_103448.xlsx",
+    "total_registros": 3,
+    "total_sucesso": 3,
+    "total_erro": 0,
+    "usou_api_chatgpt": false
+}
